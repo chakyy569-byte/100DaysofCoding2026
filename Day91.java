@@ -1,4 +1,4 @@
-public class Day89 {
+public class Day91 {
     static int tambah(int a, int b) {
         return a + b;
     }
